@@ -1,5 +1,9 @@
 # 酷安技术知识技能库
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1457092797.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872076431&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 仅收录脱离个人身份、重新整理后的通用知识技能，不分发原帖正文、图片、评论、用户资料或采集数据库。技能内的必要来源链接用于核对依据，不代表原文随库分发。
 
 欢迎[投稿技术知识](https://github.com/LIghtJUNction/coolapk-skills/issues/new?template=contribute-knowledge.yml)、[纠错或补充](https://github.com/LIghtJUNction/coolapk-skills/issues/new?template=correction.yml)，也可以直接提交 Pull Request。请用自己的话整理知识，附来源和公开下载资源；不要提交原始帖子、评论、个人资料或私密凭据。
